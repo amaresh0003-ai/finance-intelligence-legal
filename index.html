@@ -1,224 +1,597 @@
-# Privacy Policy – Finance Intelligence
-
-**Effective date:** [Enter the actual publication date]  
-**Last updated:** [Enter the actual publication date]
-
-## 1. Introduction
-
-Finance Intelligence is a personal finance management Android application developed and published by **Amaresh Patteda**.
-
-The application helps users manage personal financial information, including income, expenses, accounts, loans, budgets, savings and financial reports.
-
-Finance Intelligence is designed as an offline-first application. The developer does not operate a backend server to collect or store users' financial records.
-
-This Privacy Policy explains what information the application accesses, how it is stored and processed, when it is transferred to third-party services, and how users can delete their information.
-
-## 2. Information handled by the application
-
-Depending on the features users choose to use, Finance Intelligence may process the following information:
-
-### Financial information
-
-Users may enter and manage:
-- Income and expense transactions.
-- Account names and balances.
-- Loan details, repayment schedules and interest information.
-- Credit card and debt information.
-- Budgets, savings targets and financial planning assumptions.
-- Financial scenarios, analytics and reports.
-
-This information is stored locally on the user's device.
-
-### Application and security information
-
-The application may maintain:
-- App Lock PIN verification information.
-- Security and authentication preferences.
-- Backup and restore metadata.
-- Application settings and financial calculation preferences.
-- Local security audit records and backup history.
-
-The application does not store the App Lock PIN in plaintext.
-
-### Google account information
-
-If a user connects Google Drive, the application may access the Google account information needed to identify the connected account, including its email address and display name.
-
-This is an optional feature and is not required to use the application's offline financial management functionality.
-
-## 3. How information is stored
-
-### Local storage
-
-Financial records are stored in a local Room database protected using SQLCipher database encryption.
-
-Database encryption keys are protected using Android Keystore, with hardware-backed protection used where supported by the device.
-
-Some application preferences and operational metadata are stored separately in Android app-private DataStore storage. These values are not all encrypted using SQLCipher.
-
-The application also uses Android Keystore to protect selected cryptographic keys and sensitive metadata.
-
-The application disables Android automatic backup for its private application data.
-
-### PIN and biometric protection
-
-The optional App Lock feature supports PIN and biometric/device authentication where supported by Android.
-
-The PIN is represented by a salted password-based verifier rather than stored as plaintext.
-
-Biometric authentication is handled using Android's biometric authentication facilities. Biometric data itself is not collected or stored by the application.
-
-## 4. Optional Google Drive backup
-
-Users may optionally connect Google Drive to create and manage backups.
-
-The application requests the Google Drive `drive.file` OAuth permission. This allows the application to work with files it creates or that the user explicitly opens through the supported Google Drive integration.
-
-### Backup encryption
-
-Backup contents are encrypted on the device before upload using AES-256-GCM.
-
-Backup protection uses password-based key derivation and Android Keystore-protected key material, depending on the backup format and workflow.
-
-The application supports manual and automatic backup functionality.
-
-### Information transferred to Google Drive
-
-When a backup is uploaded, Google Drive may receive:
-- The backup filename.
-- File size and MIME type.
-- Backup format and version metadata.
-- Schema and record-count metadata.
-- A SHA-256 hash prefix.
-- Other application backup metadata.
-
-The backup payload itself is encrypted before upload. Not all file metadata is encrypted.
-
-Google Drive and Google Play Services process information according to their own applicable privacy policies and terms.
-
-The developer does not receive a copy of the user's financial records through a developer-operated backend.
-
-### Automatic backup and retention
-
-Automatic backup is optional and must be configured by the user.
-
-Users can configure available backup scheduling and retention preferences in the application.
-
-Automatic retention cleanup applies to eligible automatic backups. It does not automatically delete manual backups.
-
-### Disconnecting Google Drive
-
-Disconnecting Google Drive:
-- Clears the application's locally maintained connection state and cached access token where supported.
-- Disables automatic backup.
-- Does not delete existing backup files from Google Drive.
-- Does not necessarily revoke the Google account's authorization grant.
-
-Users can separately manage and delete Finance Intelligence backup files through the application's Cloud Backups interface or Google Drive.
-
-## 5. PDF and CSV exports
-
-Users can export financial reports in PDF and CSV formats using Android's system document picker.
-
-Exported PDF and CSV files are not encrypted by Finance Intelligence.
-
-Once exported, these files are controlled by the user and may be accessible to other applications, cloud storage providers or people who have access to the selected destination.
-
-Users should choose a secure storage location and avoid sharing exported reports unnecessarily.
-
-## 6. Notifications
-
-The application may display payment reminders and other user-configured notifications.
-
-Notification permission is requested where required by Android.
-
-Notifications are designed to avoid exposing sensitive financial amounts, account numbers or lender names in notification content.
-
-Users can disable notifications through application settings or Android system settings.
-
-## 7. Information sharing and third-party services
-
-Finance Intelligence does not operate its own backend for collecting or selling personal financial records.
-
-Information may be processed by the following services when relevant features are used:
-
-- **Google Play Services:** Used for Google authentication and related platform functionality.
-- **Google Drive:** Used for optional backup uploads, downloads and management.
-- **Android operating system:** Provides secure storage, biometric authentication, notifications and file-selection facilities.
-
-The application does not include advertising, analytics, Firebase, crash-reporting or AI/LLM SDKs in its audited release dependencies.
-
-The application does not request SMS, contacts, call-log, location, camera or microphone permissions.
-
-Third-party services process information under their own privacy policies and terms.
-
-## 8. Data retention and deletion
-
-### Local data
-
-Financial information remains in the application's local storage until the user deletes it, resets the application, or removes the application and its associated private data through Android.
-
-The application provides:
-
-**Settings → Demo Data & Local Storage → Delete All Local Data & Reset App**
-
-This operation is intended to remove local financial records, application preferences and associated local encryption material.
-
-The application requires confirmation and, where configured, PIN or biometric authentication.
-
-If cleanup fails, the application reports an error rather than intentionally treating a partial reset as successful.
-
-### Google Drive data
-
-Deleting local application data does not automatically delete backup files stored in Google Drive.
-
-Users must separately delete cloud backups using the Cloud Backups interface or Google Drive.
-
-### Exported files
-
-Files previously exported through Android's document picker are outside the application's private storage and are not automatically deleted by a local application reset.
-
-## 9. Data security
-
-The application uses security measures including:
-- SQLCipher database encryption.
-- Android Keystore-protected encryption keys.
-- AES-256-GCM backup encryption.
-- HTTPS-only network communication for supported remote connections.
-- PIN and biometric/device authentication options.
-- Android backup restrictions for application-private data.
-
-No application can guarantee absolute security. Users should keep their devices updated, protect their device credentials and avoid sharing financial exports or backup recovery passwords.
-
-## 10. Children's privacy
-
-[Publisher confirmation required: Confirm the intended minimum user age and whether the application is directed to children.]
-
-The application is intended for personal financial management and is not designed as a child-directed service.
-
-## 11. Changes to this Privacy Policy
-
-This Privacy Policy may be updated when application functionality, data handling practices or applicable legal requirements change.
-
-The latest version will be made available at the published Privacy Policy URL. The effective date and last-updated date will be revised when material changes are made.
-
-Users should review this page periodically.
-
-## 12. Governing jurisdiction
-
-This Privacy Policy is intended for the initial distribution of Finance Intelligence in India.
-
-Applicable laws of India govern matters relating to this Privacy Policy, subject to applicable legal requirements.
-
-## 13. Contact information
-
-For privacy questions, data-handling inquiries or support requests, contact:
-
-**Developer / Publisher:** Amaresh Patteda  
-**Application:** Finance Intelligence  
-**Support email:** amaresh0003@gmail.com  
-**Jurisdiction:** India
-
----
-
-*This Privacy Policy describes the application's audited data-handling design. It should be reviewed and updated if the application adds new permissions, SDKs, backend services, account functionality or data-sharing features.*
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Privacy Policy | Finance Intelligence</title>
+
+    <meta name="description"
+          content="Privacy Policy for Finance Intelligence, a personal finance management Android application.">
+
+    <style>
+        :root {
+            color-scheme: light;
+            --primary: #174ea6;
+            --text: #253044;
+            --muted: #637083;
+            --background: #f5f7fb;
+            --surface: #ffffff;
+            --border: #e3e8ef;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid var(--border);
+            padding: 32px 20px;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 30px;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            color: var(--muted);
+        }
+
+        main {
+            max-width: 900px;
+            margin: 32px auto;
+            padding: 40px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        h2 {
+            margin-top: 34px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+            color: var(--primary);
+            font-size: 21px;
+        }
+
+        h3 {
+            margin-top: 22px;
+            font-size: 17px;
+        }
+
+        p, li {
+            font-size: 15px;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .policy-meta {
+            padding: 16px 20px;
+            background: #f5f8fd;
+            border-radius: 8px;
+            margin-bottom: 28px;
+        }
+
+        .policy-meta p {
+            margin: 4px 0;
+        }
+
+        .contact {
+            padding: 20px;
+            background: #f5f8fd;
+            border-radius: 8px;
+            margin-top: 18px;
+        }
+
+        footer {
+            max-width: 900px;
+            margin: 0 auto 30px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 13px;
+            padding: 0 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 25px 18px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            main {
+                margin: 16px;
+                padding: 22px 18px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>Finance Intelligence</h1>
+        <p>Privacy Policy</p>
+    </div>
+</header>
+
+<main>
+
+    <div class="policy-meta">
+        <p><strong>Effective date:</strong> 26 December 2026</p>
+        <p><strong>Last updated:</strong> 26 December 2026</p>
+        <p><strong>Developer / Publisher:</strong> Amaresh Patteda</p>
+    </div>
+
+    <h2>1. Introduction</h2>
+
+    <p>
+        Finance Intelligence is a personal finance management Android
+        application developed and published by Amaresh Patteda.
+    </p>
+
+    <p>
+        The application helps users manage personal financial information,
+        including income, expenses, accounts, loans, budgets, savings and
+        financial reports.
+    </p>
+
+    <p>
+        Finance Intelligence is designed as an offline-first application.
+        The developer does not operate a backend server to collect or
+        store users' financial records.
+    </p>
+
+    <p>
+        This Privacy Policy explains what information the application
+        accesses, how it is stored and processed, when it is transferred
+        to third-party services, and how users can delete their information.
+    </p>
+
+    <h2>2. Information Handled by the Application</h2>
+
+    <p>
+        Depending on the features users choose to use, Finance Intelligence
+        may process the following information.
+    </p>
+
+    <h3>Financial Information</h3>
+
+    <p>Users may enter and manage:</p>
+
+    <ul>
+        <li>Income and expense transactions.</li>
+        <li>Account names and balances.</li>
+        <li>Loan details, repayment schedules and interest information.</li>
+        <li>Credit card and debt information.</li>
+        <li>Budgets, savings targets and financial planning assumptions.</li>
+        <li>Financial scenarios, analytics and reports.</li>
+    </ul>
+
+    <p>
+        This information is stored locally on the user's device.
+    </p>
+
+    <h3>Application and Security Information</h3>
+
+    <p>The application may maintain:</p>
+
+    <ul>
+        <li>App Lock PIN verification information.</li>
+        <li>Security and authentication preferences.</li>
+        <li>Backup and restore metadata.</li>
+        <li>Application settings and financial calculation preferences.</li>
+        <li>Local security audit records and backup history.</li>
+    </ul>
+
+    <p>
+        The application does not store the App Lock PIN in plaintext.
+    </p>
+
+    <h3>Google Account Information</h3>
+
+    <p>
+        If a user connects Google Drive, the application may access
+        Google account information needed to identify the connected
+        account, including its email address and display name.
+    </p>
+
+    <p>
+        This is an optional feature and is not required to use the
+        application's offline financial management functionality.
+    </p>
+
+    <h2>3. How Information Is Stored</h2>
+
+    <h3>Local Storage</h3>
+
+    <p>
+        Financial records are stored in a local Room database protected
+        using SQLCipher database encryption.
+    </p>
+
+    <p>
+        Database encryption keys are protected using Android Keystore,
+        with hardware-backed protection used where supported by the device.
+    </p>
+
+    <p>
+        Some application preferences and operational metadata are stored
+        separately in Android app-private DataStore storage. These values
+        are not all encrypted using SQLCipher.
+    </p>
+
+    <p>
+        The application also uses Android Keystore to protect selected
+        cryptographic keys and sensitive metadata.
+    </p>
+
+    <p>
+        The application disables Android automatic backup for its private
+        application data.
+    </p>
+
+    <h3>PIN and Biometric Protection</h3>
+
+    <p>
+        The optional App Lock feature supports PIN and biometric or device
+        authentication where supported by Android.
+    </p>
+
+    <p>
+        The PIN is represented by a salted password-based verifier rather
+        than stored as plaintext.
+    </p>
+
+    <p>
+        Biometric authentication is handled using Android's biometric
+        authentication facilities. Biometric data itself is not collected
+        or stored by the application.
+    </p>
+
+    <h2>4. Optional Google Drive Backup</h2>
+
+    <p>
+        Users may optionally connect Google Drive to create and manage backups.
+    </p>
+
+    <p>
+        The application requests the Google Drive
+        <strong>drive.file</strong> OAuth permission. This allows the
+        application to work with files it creates or that the user
+        explicitly opens through the supported Google Drive integration.
+    </p>
+
+    <h3>Backup Encryption</h3>
+
+    <p>
+        Backup contents are encrypted on the device before upload
+        using AES-256-GCM.
+    </p>
+
+    <p>
+        Backup protection uses password-based key derivation and
+        Android Keystore-protected key material, depending on the
+        backup format and workflow.
+    </p>
+
+    <p>
+        The application supports manual and automatic backup functionality.
+    </p>
+
+    <h3>Information Transferred to Google Drive</h3>
+
+    <p>When a backup is uploaded, Google Drive may receive:</p>
+
+    <ul>
+        <li>The backup filename.</li>
+        <li>File size and MIME type.</li>
+        <li>Backup format and version metadata.</li>
+        <li>Schema and record-count metadata.</li>
+        <li>A SHA-256 hash prefix.</li>
+        <li>Other application backup metadata.</li>
+    </ul>
+
+    <p>
+        The backup payload itself is encrypted before upload.
+        Not all file metadata is encrypted.
+    </p>
+
+    <p>
+        Google Drive and Google Play Services process information
+        according to their own applicable privacy policies and terms.
+    </p>
+
+    <p>
+        The developer does not receive a copy of the user's financial
+        records through a developer-operated backend.
+    </p>
+
+    <h3>Automatic Backup and Retention</h3>
+
+    <p>
+        Automatic backup is optional and must be configured by the user.
+        Users can configure available backup scheduling and retention
+        preferences in the application.
+    </p>
+
+    <p>
+        Automatic retention cleanup applies to eligible automatic backups.
+        It does not automatically delete manual backups.
+    </p>
+
+    <h3>Disconnecting Google Drive</h3>
+
+    <p>Disconnecting Google Drive:</p>
+
+    <ul>
+        <li>Clears the application's locally maintained connection state and cached access token where supported.</li>
+        <li>Disables automatic backup.</li>
+        <li>Does not delete existing backup files from Google Drive.</li>
+        <li>Does not necessarily revoke the Google account's authorization grant.</li>
+    </ul>
+
+    <p>
+        Users can separately manage and delete Finance Intelligence backup
+        files through the application's Cloud Backups interface or Google Drive.
+    </p>
+
+    <h2>5. PDF and CSV Exports</h2>
+
+    <p>
+        Users can export financial reports in PDF and CSV formats using
+        Android's system document picker.
+    </p>
+
+    <p>
+        Exported PDF and CSV files are not encrypted by Finance Intelligence.
+    </p>
+
+    <p>
+        Once exported, these files are controlled by the user and may be
+        accessible to other applications, cloud storage providers or people
+        who have access to the selected destination.
+    </p>
+
+    <p>
+        Users should choose a secure storage location and avoid sharing
+        exported reports unnecessarily.
+    </p>
+
+    <h2>6. Notifications</h2>
+
+    <p>
+        The application may display payment reminders and other
+        user-configured notifications.
+    </p>
+
+    <p>
+        Notification permission is requested where required by Android.
+    </p>
+
+    <p>
+        Notifications are designed to avoid exposing sensitive financial
+        amounts, account numbers or lender names in notification content.
+    </p>
+
+    <p>
+        Users can disable notifications through application settings
+        or Android system settings.
+    </p>
+
+    <h2>7. Information Sharing and Third-Party Services</h2>
+
+    <p>
+        Finance Intelligence does not operate its own backend for collecting
+        or selling personal financial records.
+    </p>
+
+    <p>
+        Information may be processed by the following services when
+        relevant features are used:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Google Play Services:</strong>
+            Used for Google authentication and related platform functionality.
+        </li>
+        <li>
+            <strong>Google Drive:</strong>
+            Used for optional backup uploads, downloads and management.
+        </li>
+        <li>
+            <strong>Android operating system:</strong>
+            Provides secure storage, biometric authentication, notifications
+            and file-selection facilities.
+        </li>
+    </ul>
+
+    <p>
+        The application does not include advertising, analytics, Firebase,
+        crash-reporting or AI/LLM SDKs in its audited release dependencies.
+    </p>
+
+    <p>
+        The application does not request SMS, contacts, call-log, location,
+        camera or microphone permissions.
+    </p>
+
+    <p>
+        Third-party services process information under their own privacy
+        policies and terms.
+    </p>
+
+    <h2>8. Data Retention and Deletion</h2>
+
+    <h3>Local Data</h3>
+
+    <p>
+        Financial information remains in the application's local storage
+        until the user deletes it, resets the application, or removes the
+        application and its associated private data through Android.
+    </p>
+
+    <p>The application provides:</p>
+
+    <p>
+        <strong>
+            Settings → Demo Data &amp; Local Storage →
+            Delete All Local Data &amp; Reset App
+        </strong>
+    </p>
+
+    <p>
+        This operation is intended to remove local financial records,
+        application preferences and associated local encryption material.
+    </p>
+
+    <p>
+        The application requires confirmation and, where configured,
+        PIN or biometric authentication.
+    </p>
+
+    <p>
+        If cleanup fails, the application reports an error rather than
+        intentionally treating a partial reset as successful.
+    </p>
+
+    <h3>Google Drive Data</h3>
+
+    <p>
+        Deleting local application data does not automatically delete
+        backup files stored in Google Drive.
+    </p>
+
+    <p>
+        Users must separately delete cloud backups using the Cloud Backups
+        interface or Google Drive.
+    </p>
+
+    <h3>Exported Files</h3>
+
+    <p>
+        Files previously exported through Android's document picker are
+        outside the application's private storage and are not automatically
+        deleted by a local application reset.
+    </p>
+
+    <h2>9. Data Security</h2>
+
+    <p>The application uses security measures including:</p>
+
+    <ul>
+        <li>SQLCipher database encryption.</li>
+        <li>Android Keystore-protected encryption keys.</li>
+        <li>AES-256-GCM backup encryption.</li>
+        <li>HTTPS-only network communication for supported remote connections.</li>
+        <li>PIN and biometric or device authentication options.</li>
+        <li>Android backup restrictions for application-private data.</li>
+    </ul>
+
+    <p>
+        No application can guarantee absolute security. Users should keep
+        their devices updated, protect their device credentials and avoid
+        sharing financial exports or backup recovery passwords.
+    </p>
+
+    <h2>10. Children's Privacy</h2>
+
+    <p>
+        Finance Intelligence is designed for general personal financial
+        management and is not directed towards children.
+    </p>
+
+    <p>
+        The application is not designed as a child-directed service.
+        Users should not provide personal information belonging to
+        children through the application.
+    </p>
+
+    <h2>11. Changes to This Privacy Policy</h2>
+
+    <p>
+        This Privacy Policy may be updated when application functionality,
+        data handling practices or applicable legal requirements change.
+    </p>
+
+    <p>
+        The latest version will be made available at the published
+        Privacy Policy URL. The effective date and last-updated date
+        will be revised when material changes are made.
+    </p>
+
+    <p>
+        Users should review this page periodically.
+    </p>
+
+    <h2>12. Governing Jurisdiction</h2>
+
+    <p>
+        This Privacy Policy is intended for the initial distribution
+        of Finance Intelligence in India.
+    </p>
+
+    <p>
+        Applicable laws of India govern matters relating to this
+        Privacy Policy, subject to applicable legal requirements.
+    </p>
+
+    <h2>13. Contact Information</h2>
+
+    <div class="contact">
+        <p><strong>Developer / Publisher:</strong> Amaresh Patteda</p>
+        <p><strong>Application:</strong> Finance Intelligence</p>
+        <p>
+            <strong>Support email:</strong>
+            <a href="mailto:amaresh0003@gmail.com">
+                amaresh0003@gmail.com
+            </a>
+        </p>
+        <p><strong>Jurisdiction:</strong> India</p>
+    </div>
+
+</main>
+
+<footer>
+    <p>
+        &copy; 2026 Amaresh Patteda. All rights reserved.
+        Finance Intelligence.
+    </p>
+</footer>
+
+</body>
+</html>
+```
